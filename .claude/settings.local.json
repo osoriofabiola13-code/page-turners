@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /c/Users/osori/projects/page-turners/backend/page_turners)",
+      "Bash(mkdir -p /c/Users/osori/projects/page-turners/backend/api)",
+      "Bash(mkdir -p /c/Users/osori/projects/page-turners/mobile/src/config)",
+      "Bash(mkdir -p /c/Users/osori/projects/page-turners/mobile/src/services)",
+      "Bash(mkdir -p /c/Users/osori/projects/page-turners/mobile/src/context)"
+    ]
+  }
+}

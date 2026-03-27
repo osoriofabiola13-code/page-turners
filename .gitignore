@@ -1,0 +1,79 @@
+# ============================================================
+# Python / Django
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.dist-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Django specific
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+local_settings.py
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# ============================================================
+# Node / React Native / Expo
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# React Native
+.gradle/
+android/app/build/
+android/.gradle/
+ios/Pods/
+ios/build/
+*.xcworkspace/
+*.pbxproj
+
+# Build output
+build/
+
+# ============================================================
+# Editors & OS
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Logs & misc
+# ============================================================
+*.log
+.cache/
+coverage/
+.pytest_cache/
+.mypy_cache/
